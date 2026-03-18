@@ -1,0 +1,61 @@
+{
+    "name": "scabo/coleo-starter-app",
+    "version": "1.0.0",
+    "description": "",
+    "keywords": [],
+    "type": "application",
+    "license": "MIT",
+    "repositories": [
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-router"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-middleware"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-model"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-form"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-view"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-request-handler"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/scabo/coleo-core"
+        }
+        
+    ],
+    "require": {
+        "scabo/coleo-router": "dev-main",
+        "scabo/coleo-middleware": "dev-main",
+        "scabo/coleo-model": "dev-main",
+        "scabo/coleo-request-handler": "dev-main",
+        "scabo/coleo-form": "dev-main",
+        "scabo/coleo-view": "dev-main",
+        "scabo/coleo-core": "dev-main",
+        "php-di/php-di": "^7.1"
+    },
+    "scripts": {
+    },
+    "autoload": {
+        "psr-4": {
+            "ColeoApp\\": "app/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ColeoAppTest\\": "tests/"
+        }
+    }
+}
